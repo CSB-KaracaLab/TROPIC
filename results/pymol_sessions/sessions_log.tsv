@@ -1,0 +1,469 @@
+domain_domain/008_human-cparvum_ENSP00000264382-PF01055_XP_627049.1-PF01055	B	A	474	426		AF2.1	0.16	409	all CA
+domain_domain/008_human-cparvum_ENSP00000264382-PF01055_XP_627049.1-PF01055	B	A	474	426		AF2.2	0.11	423	all CA
+domain_domain/008_human-cparvum_ENSP00000264382-PF01055_XP_627049.1-PF01055	B	A	474	426		AF3	0.22	416	all CA
+domain_domain/016_human-cparvum_ENSP00000340466-PF13802_XP_627049.1-PF01055	A	B	71	426		AF2.1	0.31	294	all CA
+domain_domain/016_human-cparvum_ENSP00000340466-PF13802_XP_627049.1-PF01055	A	B	71	426		AF2.2	0.29	286	all CA
+domain_domain/016_human-cparvum_ENSP00000340466-PF13802_XP_627049.1-PF01055	A	B	71	426		AF3	0.40	281	all CA
+domain_domain/020_human-glamblia_ENSP00000357981-PF00112_XP_001706373.1	A	B	215	221		AF2.1	0.20	191	all CA
+domain_domain/020_human-glamblia_ENSP00000357981-PF00112_XP_001706373.1	A	B	215	221		AF2.2	0.19	197	all CA
+domain_domain/020_human-glamblia_ENSP00000357981-PF00112_XP_001706373.1	A	B	215	221		AF3	0.27	203	all CA
+domain_domain/023_human-glamblia_ENSP00000357981-PF028246_XP_001709033.1	A	B	60	221		AF2.1	0.18	191	all CA
+domain_domain/023_human-glamblia_ENSP00000357981-PF028246_XP_001709033.1	A	B	60	221		AF2.2	0.17	210	all CA
+domain_domain/023_human-glamblia_ENSP00000357981-PF028246_XP_001709033.1	A	B	60	221		AF3	0.30	202	all CA
+domain_domain/024_human-glamblia_ENSP00000357981-PF08246_XP_001704582.1	A	B	60	219		AF2.1	0.28	207	all CA
+domain_domain/024_human-glamblia_ENSP00000357981-PF08246_XP_001704582.1	A	B	60	219		AF2.2	0.14	208	all CA
+domain_domain/024_human-glamblia_ENSP00000357981-PF08246_XP_001704582.1	A	B	60	219		AF3	0.24	190	all CA
+domain_domain/025_human-glamblia_ENSP00000357981-PF08246_XP_001704877.1	A	B	60	222		AF2.1	0.19	202	all CA
+domain_domain/025_human-glamblia_ENSP00000357981-PF08246_XP_001704877.1	A	B	60	222		AF2.2	0.08	183	all CA
+domain_domain/025_human-glamblia_ENSP00000357981-PF08246_XP_001704877.1	A	B	60	222		AF3	0.23	200	all CA
+domain_domain/026_human-glamblia_ENSP00000357981-PF08246_XP_001706373.1	A	B	60	221		AF2.1	0.15	203	all CA
+domain_domain/026_human-glamblia_ENSP00000357981-PF08246_XP_001706373.1	A	B	60	221		AF2.2	0.09	198	all CA
+domain_domain/026_human-glamblia_ENSP00000357981-PF08246_XP_001706373.1	A	B	60	221		AF3	0.26	200	all CA
+domain_domain/027_human-glamblia_ENSP00000357981-PF08246_XP_001708083.1	A	B	60	218		AF2.1	0.32	198	all CA
+domain_domain/027_human-glamblia_ENSP00000357981-PF08246_XP_001708083.1	A	B	60	218		AF2.2	0.11	208	all CA
+domain_domain/027_human-glamblia_ENSP00000357981-PF08246_XP_001708083.1	A	B	60	218		AF3	0.18	185	all CA
+domain_domain/028_human-lbraziliensis_ENSP00000227378_XP_001566161.1	B	A	607	605		AF2.1	0.65	495	all CA
+domain_domain/028_human-lbraziliensis_ENSP00000227378_XP_001566161.1	B	A	607	605		AF2.2	0.24	495	all CA
+domain_domain/028_human-lbraziliensis_ENSP00000227378_XP_001566161.1	B	A	607	605		AF3	0.60	586	all CA
+domain_domain/031_human-lbraziliensis_ENSP00000357998_XP_001566161.1	A	B	58	605		AF2.1	0.80	509	all CA
+domain_domain/031_human-lbraziliensis_ENSP00000357998_XP_001566161.1	A	B	58	605		AF2.2	0.44	515	all CA
+domain_domain/031_human-lbraziliensis_ENSP00000357998_XP_001566161.1	A	B	58	605		AF3	0.87	533	all CA
+domain_domain/039_human-ldonovani_ENSP00000366179_XP_003862230.1	A	B	62	605		AF2.1	0.54	433	all CA
+domain_domain/039_human-ldonovani_ENSP00000366179_XP_003862230.1	A	B	62	605		AF2.2	0.32	495	all CA
+domain_domain/039_human-ldonovani_ENSP00000366179_XP_003862230.1	A	B	62	605		AF3	0.80	471	all CA
+domain_domain/040_human-ldonovani_ENSP00000384144_XP_003862230.1	A	B	597	605		AF2.1	0.80	484	all CA
+domain_domain/040_human-ldonovani_ENSP00000384144_XP_003862230.1	A	B	597	605		AF2.2	0.34	486	all CA
+domain_domain/040_human-ldonovani_ENSP00000384144_XP_003862230.1	A	B	597	605		AF3	0.44	484	all CA
+domain_domain/046_human-linfantum_ENSP00000221801_XP_001463268.1	B	A	227	75		AF2.1	0.19	207	all CA
+domain_domain/046_human-linfantum_ENSP00000221801_XP_001463268.1	B	A	227	75		AF2.2	0.15	193	all CA
+domain_domain/046_human-linfantum_ENSP00000221801_XP_001463268.1	B	A	227	75		AF3	0.22	210	all CA
+domain_domain/047_human-linfantum_ENSP00000227378_XP_001470161.1	B	A	607	605		AF2.1	0.69	513	all CA
+domain_domain/047_human-linfantum_ENSP00000227378_XP_001470161.1	B	A	607	605		AF2.2	0.31	513	all CA
+domain_domain/047_human-linfantum_ENSP00000227378_XP_001470161.1	B	A	607	605		AF3	0.58	539	all CA
+domain_domain/048_human-linfantum_ENSP00000249356_XP_001470161.1	A	B	61	605		AF2.1	0.76	485	all CA
+domain_domain/048_human-linfantum_ENSP00000249356_XP_001470161.1	A	B	61	605		AF2.2	0.33	418	all CA
+domain_domain/048_human-linfantum_ENSP00000249356_XP_001470161.1	A	B	61	605		AF3	0.56	493	all CA
+domain_domain/054_human-linfantum_ENSP00000309334_XP_001463268.1	B	A	192	75		AF2.1	0.23	153	all CA
+domain_domain/054_human-linfantum_ENSP00000309334_XP_001463268.1	B	A	192	75		AF2.2	0.15	145	all CA
+domain_domain/054_human-linfantum_ENSP00000309334_XP_001463268.1	B	A	192	75		AF3	0.24	180	all CA
+domain_domain/065_human-lmexicana_ENSP00000227378_XP_003876961.1	B	A	607	605		AF2.1	0.69	515	all CA
+domain_domain/065_human-lmexicana_ENSP00000227378_XP_003876961.1	B	A	607	605		AF2.2	0.28	528	all CA
+domain_domain/065_human-lmexicana_ENSP00000227378_XP_003876961.1	B	A	607	605		AF3	0.36	494	all CA
+domain_domain/074_human-lmexicana_ENSP00000297185_XP_003876961.1	A	B	598	605		AF2.1	0.68	530	all CA
+domain_domain/074_human-lmexicana_ENSP00000297185_XP_003876961.1	A	B	598	605		AF2.2	0.46	529	all CA
+domain_domain/074_human-lmexicana_ENSP00000297185_XP_003876961.1	A	B	598	605		AF3	0.30	488	all CA
+domain_domain/075_human-lmexicana_ENSP00000302961_XP_003876961.1	A	B	604	605		AF2.1	1.05	562	all CA
+domain_domain/075_human-lmexicana_ENSP00000302961_XP_003876961.1	A	B	604	605		AF2.2	0.19	484	all CA
+domain_domain/075_human-lmexicana_ENSP00000302961_XP_003876961.1	A	B	604	605		AF3	1.13	213	part that superposes within 3 A
+domain_domain/081_human-lmexicana_ENSP00000325875-PF02518_XP_003872486.1-PF00183	A	B	152	530		AF2.1	0.49	396	all CA
+domain_domain/081_human-lmexicana_ENSP00000325875-PF02518_XP_003872486.1-PF00183	A	B	152	530		AF2.2	0.23	401	all CA
+domain_domain/081_human-lmexicana_ENSP00000325875-PF02518_XP_003872486.1-PF00183	A	B	152	530		AF3	0.48	405	all CA
+domain_domain/083_human-lmexicana_ENSP00000335153-PF02518_XP_003872486.1-PF00183	A	B	151	530		AF2.1	0.40	403	all CA
+domain_domain/083_human-lmexicana_ENSP00000335153-PF02518_XP_003872486.1-PF00183	A	B	151	530		AF2.2	0.22	393	all CA
+domain_domain/083_human-lmexicana_ENSP00000335153-PF02518_XP_003872486.1-PF00183	A	B	151	530		AF3	0.53	404	all CA
+domain_domain/093_human-lmexicana_ENSP00000357998_XP_003876961.1	A	B	58	605		AF2.1	0.66	458	all CA
+domain_domain/093_human-lmexicana_ENSP00000357998_XP_003876961.1	A	B	58	605		AF2.2	0.39	481	all CA
+domain_domain/093_human-lmexicana_ENSP00000357998_XP_003876961.1	A	B	58	605		AF3	0.39	466	all CA
+domain_domain/096_human-lmexicana_ENSP00000364802_XP_003876961.1	B	A	607	605		AF2.1	0.85	528	all CA
+domain_domain/096_human-lmexicana_ENSP00000364802_XP_003876961.1	B	A	607	605		AF2.2	0.28	535	all CA
+domain_domain/096_human-lmexicana_ENSP00000364802_XP_003876961.1	B	A	607	605		AF3	0.42	493	all CA
+domain_domain/097_human-lmexicana_ENSP00000365991_XP_003876961.1	A	B	66	605		AF2.1	0.66	459	all CA
+domain_domain/097_human-lmexicana_ENSP00000365991_XP_003876961.1	A	B	66	605		AF2.2	0.34	485	all CA
+domain_domain/097_human-lmexicana_ENSP00000365991_XP_003876961.1	A	B	66	605		AF3	0.67	555	all CA
+domain_domain/100_human-lmexicana_ENSP00000384144_XP_003876961.1	A	B	597	605		AF2.1	0.74	485	all CA
+domain_domain/100_human-lmexicana_ENSP00000384144_XP_003876961.1	A	B	597	605		AF2.2	0.28	488	all CA
+domain_domain/100_human-lmexicana_ENSP00000384144_XP_003876961.1	A	B	597	605		AF3	1.17	203	part that superposes within 3 A
+domain_domain/101_human-pfalciparum_ENSP00000227378_PFI0875w	B	A	607	602		AF2.1	1.08	599	all CA
+domain_domain/101_human-pfalciparum_ENSP00000227378_PFI0875w	B	A	607	602		AF2.2	0.24	505	all CA
+domain_domain/101_human-pfalciparum_ENSP00000227378_PFI0875w	B	A	607	602		AF3	0.48	519	all CA
+domain_domain/102_human-pfalciparum_ENSP00000249356_PFI0875w	A	B	61	602		AF2.1	0.61	467	all CA
+domain_domain/102_human-pfalciparum_ENSP00000249356_PFI0875w	A	B	61	602		AF2.2	0.27	464	all CA
+domain_domain/102_human-pfalciparum_ENSP00000249356_PFI0875w	A	B	61	602		AF3	0.53	489	all CA
+domain_domain/103_human-pfalciparum_ENSP00000265028_PFI0875w	A	B	63	602		AF2.1	0.91	549	all CA
+domain_domain/103_human-pfalciparum_ENSP00000265028_PFI0875w	A	B	63	602		AF2.2	0.33	478	all CA
+domain_domain/103_human-pfalciparum_ENSP00000265028_PFI0875w	A	B	63	602		AF3	0.49	472	all CA
+domain_domain/105_human-pfalciparum_ENSP00000277865-PF02812_PF14_0286	A	B	129	246		AF2.1	0.13	208	all CA
+domain_domain/105_human-pfalciparum_ENSP00000277865-PF02812_PF14_0286	A	B	129	246		AF2.2	0.10	219	all CA
+domain_domain/105_human-pfalciparum_ENSP00000277865-PF02812_PF14_0286	A	B	129	246		AF3	0.22	197	all CA
+domain_domain/106_human-pfalciparum_ENSP00000297185_PFI0875w	A	B	598	602		AF2.1	0.88	536	all CA
+domain_domain/106_human-pfalciparum_ENSP00000297185_PFI0875w	A	B	598	602		AF2.2	0.28	466	all CA
+domain_domain/106_human-pfalciparum_ENSP00000297185_PFI0875w	A	B	598	602		AF3	0.31	492	all CA
+domain_domain/108_human-pfalciparum_ENSP00000310219_PFI0875w	B	A	606	602		AF2.1	1.02	558	all CA
+domain_domain/108_human-pfalciparum_ENSP00000310219_PFI0875w	B	A	606	602		AF2.2	0.28	501	all CA
+domain_domain/108_human-pfalciparum_ENSP00000310219_PFI0875w	B	A	606	602		AF3	0.55	578	all CA
+domain_domain/109_human-pfalciparum_ENSP00000318687_PFI0875w	B	A	703	602		AF2.1	0.43	561	all CA
+domain_domain/109_human-pfalciparum_ENSP00000318687_PFI0875w	B	A	703	602		AF2.2	0.22	554	all CA
+domain_domain/109_human-pfalciparum_ENSP00000318687_PFI0875w	B	A	703	602		AF3	0.45	567	all CA
+domain_domain/111_human-pfalciparum_ENSP00000327589-PF02812_PF14_0286	A	B	130	246		AF2.1	0.14	207	all CA
+domain_domain/111_human-pfalciparum_ENSP00000327589-PF02812_PF14_0286	A	B	130	246		AF2.2	0.10	217	all CA
+domain_domain/111_human-pfalciparum_ENSP00000327589-PF02812_PF14_0286	A	B	130	246		AF3	0.20	200	all CA
+domain_domain/114_human-pfalciparum_ENSP00000357998_PFI0875w	A	B	58	602		AF2.1	0.75	514	all CA
+domain_domain/114_human-pfalciparum_ENSP00000357998_PFI0875w	A	B	58	602		AF2.2	0.32	440	all CA
+domain_domain/114_human-pfalciparum_ENSP00000357998_PFI0875w	A	B	58	602		AF3	0.59	512	all CA
+domain_domain/116_human-pfalciparum_ENSP00000364802_PFI0875w	B	A	607	602		AF2.1	1.01	549	all CA
+domain_domain/116_human-pfalciparum_ENSP00000364802_PFI0875w	B	A	607	602		AF2.2	0.32	535	all CA
+domain_domain/116_human-pfalciparum_ENSP00000364802_PFI0875w	B	A	607	602		AF3	0.53	546	all CA
+domain_domain/117_human-pfalciparum_ENSP00000365991_PFI0875w	A	B	66	602		AF2.1	0.65	493	all CA
+domain_domain/117_human-pfalciparum_ENSP00000365991_PFI0875w	A	B	66	602		AF2.2	0.29	456	all CA
+domain_domain/117_human-pfalciparum_ENSP00000365991_PFI0875w	A	B	66	602		AF3	0.43	494	all CA
+domain_domain/118_human-pfalciparum_ENSP00000366179_PFI0875w	A	B	62	602		AF2.1	0.57	468	all CA
+domain_domain/118_human-pfalciparum_ENSP00000366179_PFI0875w	A	B	62	602		AF2.2	0.51	477	all CA
+domain_domain/118_human-pfalciparum_ENSP00000366179_PFI0875w	A	B	62	602		AF3	0.42	451	all CA
+domain_domain/125_human-pknowlesi_ENSP00000227378_PKH_071520	B	A	607	602		AF2.1	0.96	571	all CA
+domain_domain/125_human-pknowlesi_ENSP00000227378_PKH_071520	B	A	607	602		AF2.2	0.23	510	all CA
+domain_domain/125_human-pknowlesi_ENSP00000227378_PKH_071520	B	A	607	602		AF3	0.43	577	all CA
+domain_domain/126_human-pknowlesi_ENSP00000249356_PKH_071520	A	B	61	602		AF2.1	0.63	457	all CA
+domain_domain/126_human-pknowlesi_ENSP00000249356_PKH_071520	A	B	61	602		AF2.2	0.21	461	all CA
+domain_domain/126_human-pknowlesi_ENSP00000249356_PKH_071520	A	B	61	602		AF3	0.50	485	all CA
+domain_domain/137_human-pknowlesi_ENSP00000354554_PKH_124300	B	A	272	217		AF2.1	0.16	247	all CA
+domain_domain/137_human-pknowlesi_ENSP00000354554_PKH_124300	B	A	272	217		AF2.2	0.10	258	all CA
+domain_domain/137_human-pknowlesi_ENSP00000354554_PKH_124300	B	A	272	217		AF3	0.19	262	all CA
+domain_domain/143_human-pvivax_ENSP00000227378_PVX_099315	B	A	607	602		AF2.1	0.95	546	all CA
+domain_domain/143_human-pvivax_ENSP00000227378_PVX_099315	B	A	607	602		AF2.2	0.21	512	all CA
+domain_domain/143_human-pvivax_ENSP00000227378_PVX_099315	B	A	607	602		AF3	0.40	522	all CA
+domain_domain/144_human-pvivax_ENSP00000249356_PVX_099315	A	B	61	602		AF2.1	0.55	456	all CA
+domain_domain/144_human-pvivax_ENSP00000249356_PVX_099315	A	B	61	602		AF2.2	0.28	454	all CA
+domain_domain/144_human-pvivax_ENSP00000249356_PVX_099315	A	B	61	602		AF3	0.42	488	all CA
+domain_domain/149_human-pvivax_ENSP00000262061_PVX_113995	A	B	140	690		AF2.1	1.48	496	all CA
+domain_domain/149_human-pvivax_ENSP00000262061_PVX_113995	A	B	140	690		AF2.2	0.75	510	all CA
+domain_domain/149_human-pvivax_ENSP00000262061_PVX_113995	A	B	140	690		AF3	0.92	488	all CA
+domain_domain/155_human-pvivax_ENSP00000332887_PVX_117325	A	B	54	217		AF2.1	0.21	166	all CA
+domain_domain/155_human-pvivax_ENSP00000332887_PVX_117325	A	B	54	217		AF2.2	0.31	162	all CA
+domain_domain/155_human-pvivax_ENSP00000332887_PVX_117325	A	B	54	217		AF3	0.31	175	all CA
+domain_domain/156_human-pvivax_ENSP00000354554_PVX_117325	B	A	272	217		AF2.1	0.17	251	all CA
+domain_domain/156_human-pvivax_ENSP00000354554_PVX_117325	B	A	272	217		AF2.2	0.11	256	all CA
+domain_domain/156_human-pvivax_ENSP00000354554_PVX_117325	B	A	272	217		AF3	0.21	263	all CA
+domain_domain/163_human-smansoni_ENSP00000244601_Smp_035980__mRNA	A	B	70	226		AF2.1	0.47	97	part that superposes within 3 A
+domain_domain/163_human-smansoni_ENSP00000244601_Smp_035980__mRNA	A	B	70	226		AF2.2	0.39	97	part that superposes within 3 A
+domain_domain/163_human-smansoni_ENSP00000244601_Smp_035980__mRNA	A	B	70	226		AF3	0.75	97	part that superposes within 3 A
+domain_domain/175_human-smansoni_ENSP00000348924_Smp_035980__mRNA	A	B	71	226		AF2.1	0.72	109	part that superposes within 3 A
+domain_domain/175_human-smansoni_ENSP00000348924_Smp_035980__mRNA	A	B	71	226		AF2.2	2.99	149	all CA
+domain_domain/175_human-smansoni_ENSP00000348924_Smp_035980__mRNA	A	B	71	226		AF3	1.03	98	part that superposes within 3 A
+domain_domain/176_human-smansoni_ENSP00000353074_Smp_035980__mRNA	A	B	71	226		AF2.1	0.97	99	part that superposes within 3 A
+domain_domain/176_human-smansoni_ENSP00000353074_Smp_035980__mRNA	A	B	71	226		AF2.2	0.84	96	part that superposes within 3 A
+domain_domain/176_human-smansoni_ENSP00000353074_Smp_035980__mRNA	A	B	71	226		AF3	0.63	88	part that superposes within 3 A
+domain_domain/177_human-smansoni_ENSP00000365991_Smp_049550__mRNA	A	B	422	605		AF2.1	0.57	452	all CA
+domain_domain/177_human-smansoni_ENSP00000365991_Smp_049550__mRNA	A	B	422	605		AF2.2	0.29	513	all CA
+domain_domain/177_human-smansoni_ENSP00000365991_Smp_049550__mRNA	A	B	422	605		AF3	0.49	473	all CA
+domain_domain/178_human-smansoni_ENSP00000366962_Smp_035980__mRNA	A	B	70	226		AF2.1	0.46	96	part that superposes within 3 A
+domain_domain/178_human-smansoni_ENSP00000366962_Smp_035980__mRNA	A	B	70	226		AF2.2	0.41	96	part that superposes within 3 A
+domain_domain/178_human-smansoni_ENSP00000366962_Smp_035980__mRNA	A	B	70	226		AF3	0.57	86	part that superposes within 3 A
+domain_domain/180_human-tbrucei_ENSP00000252725_EAN78692	B	A	38	33		AF2.1	0.35	29	all CA
+domain_domain/180_human-tbrucei_ENSP00000252725_EAN78692	B	A	38	33		AF2.2	0.10	33	all CA
+domain_domain/180_human-tbrucei_ENSP00000252725_EAN78692	B	A	38	33		AF3	0.21	28	all CA
+domain_domain/203_human-tcruzi_ENSP00000253788-PF01777_XP_815664.1-PF00467	B	A	85	26		AF2.1	0.55	75	all CA
+domain_domain/203_human-tcruzi_ENSP00000253788-PF01777_XP_815664.1-PF00467	B	A	85	26		AF2.2	0.29	80	all CA
+domain_domain/203_human-tcruzi_ENSP00000253788-PF01777_XP_815664.1-PF00467	B	A	85	26		AF3	0.61	84	all CA
+domain_domain/213_human-tcruzi_ENSP00000296581_XP_808372.1	B	A	64	61		AF2.1	0.26	56	all CA
+domain_domain/213_human-tcruzi_ENSP00000296581_XP_808372.1	B	A	64	61		AF2.2	0.20	51	all CA
+domain_domain/213_human-tcruzi_ENSP00000296581_XP_808372.1	B	A	64	61		AF3	0.31	51	all CA
+domain_domain/214_human-tcruzi_ENSP00000300413_XP_808372.1	B	A	65	61		AF2.1	0.17	52	all CA
+domain_domain/214_human-tcruzi_ENSP00000300413_XP_808372.1	B	A	65	61		AF2.2	0.13	51	all CA
+domain_domain/214_human-tcruzi_ENSP00000300413_XP_808372.1	B	A	65	61		AF3	0.18	48	all CA
+domain_domain/215_human-tcruzi_ENSP00000301838_XP_816718.1	A	B	81	255		AF2.1	0.26	187	all CA
+domain_domain/215_human-tcruzi_ENSP00000301838_XP_816718.1	A	B	81	255		AF2.2	0.20	192	all CA
+domain_domain/215_human-tcruzi_ENSP00000301838_XP_816718.1	A	B	81	255		AF3	0.36	205	all CA
+domain_domain/223_human-tcruzi_ENSP00000337459_XP_810491.1	A	B	80	201		AF2.1	0.22	181	all CA
+domain_domain/223_human-tcruzi_ENSP00000337459_XP_810491.1	A	B	80	201		AF2.2	0.13	186	all CA
+domain_domain/223_human-tcruzi_ENSP00000337459_XP_810491.1	A	B	80	201		AF3	0.34	181	all CA
+domain_domain/244_human-tcruzi_ENSP00000433919_XP_808372.1	B	A	130	61		AF2.1	1.33	82	part that superposes within 3 A
+domain_domain/244_human-tcruzi_ENSP00000433919_XP_808372.1	B	A	130	61		AF2.2	0.94	103	all CA
+domain_domain/244_human-tcruzi_ENSP00000433919_XP_808372.1	B	A	130	61		AF3	1.16	78	part that superposes within 3 A
+domain_domain/255_human-tgondii_ENSP00000227378_TGME49_111720	B	A	607	602		AF2.1	0.79	553	all CA
+domain_domain/255_human-tgondii_ENSP00000227378_TGME49_111720	B	A	607	602		AF2.2	0.21	492	all CA
+domain_domain/255_human-tgondii_ENSP00000227378_TGME49_111720	B	A	607	602		AF3	0.45	519	all CA
+domain_domain/258_human-tgondii_ENSP00000249356_TGME49_111720	A	B	61	602		AF2.1	0.75	503	all CA
+domain_domain/258_human-tgondii_ENSP00000249356_TGME49_111720	A	B	61	602		AF2.2	0.24	468	all CA
+domain_domain/258_human-tgondii_ENSP00000249356_TGME49_111720	A	B	61	602		AF3	0.52	486	all CA
+domain_domain/263_human-tgondii_ENSP00000307786_TGME49_046540	A	B	98	218		AF2.1	0.29	166	all CA
+domain_domain/263_human-tgondii_ENSP00000307786_TGME49_046540	A	B	98	218		AF2.2	0.14	159	all CA
+domain_domain/263_human-tgondii_ENSP00000307786_TGME49_046540	A	B	98	218		AF3	0.42	177	all CA
+domain_domain/264_human-tgondii_ENSP00000309565_TGME49_046540	A	B	65	218		AF2.1	0.23	165	all CA
+domain_domain/264_human-tgondii_ENSP00000309565_TGME49_046540	A	B	65	218		AF2.2	0.19	184	all CA
+domain_domain/264_human-tgondii_ENSP00000309565_TGME49_046540	A	B	65	218		AF3	0.39	186	all CA
+domain_domain/265_human-tgondii_ENSP00000309871_TGME49_001130	B	A	221	121		AF2.1	0.17	192	all CA
+domain_domain/265_human-tgondii_ENSP00000309871_TGME49_001130	B	A	221	121		AF2.2	0.09	159	all CA
+domain_domain/265_human-tgondii_ENSP00000309871_TGME49_001130	B	A	221	121		AF3	0.42	172	all CA
+domain_domain/267_human-tgondii_ENSP00000354554_TGME49_046540	B	A	272	218		AF2.1	0.16	244	all CA
+domain_domain/267_human-tgondii_ENSP00000354554_TGME49_046540	B	A	272	218		AF2.2	0.11	259	all CA
+domain_domain/267_human-tgondii_ENSP00000354554_TGME49_046540	B	A	272	218		AF3	0.23	269	all CA
+domain_domain/268_human-tgondii_ENSP00000358931_TGME49_008820	A	B	562	829		AF2.1	0.32	585	all CA
+domain_domain/268_human-tgondii_ENSP00000358931_TGME49_008820	A	B	562	829		AF2.2	0.32	590	all CA
+domain_domain/268_human-tgondii_ENSP00000358931_TGME49_008820	A	B	562	829		AF3	0.53	576	all CA
+domain_domain/270_human-tgondii_ENSP00000369456_TGME49_002300	B	A	179	141		AF2.1	0.14	149	all CA
+domain_domain/270_human-tgondii_ENSP00000369456_TGME49_002300	B	A	179	141		AF2.2	0.09	165	all CA
+domain_domain/270_human-tgondii_ENSP00000369456_TGME49_002300	B	A	179	141		AF3	0.45	143	all CA
+domain_domain/276_human-tspiralis_ENSP00000258091_EFV60556	B	A	491	486		AF2.1	0.36	465	all CA
+domain_domain/276_human-tspiralis_ENSP00000258091_EFV60556	B	A	491	486		AF2.2	0.18	442	all CA
+domain_domain/276_human-tspiralis_ENSP00000258091_EFV60556	B	A	491	486		AF3	0.44	401	all CA
+domain_domain/280_human-tspiralis_ENSP00000396937_EFV54008	B	A	103	94		AF2.1	0.22	94	all CA
+domain_domain/280_human-tspiralis_ENSP00000396937_EFV54008	B	A	103	94		AF2.2	0.11	95	all CA
+domain_domain/280_human-tspiralis_ENSP00000396937_EFV54008	B	A	103	94		AF3	0.31	94	all CA
+full_length/01_human-cparvum_ENSP00000264382-PF01055_XP_627049.1-PF01055_full_length	B	A	1827	1235	resi 324-797	AF2.3 on domain-domain AF2.3	0.23	460	all CA
+full_length/01_human-cparvum_ENSP00000264382-PF01055_XP_627049.1-PF01055_full_length	B	A	1827	1235	resi 324-797	AF2.1	0.31	421	all CA
+full_length/01_human-cparvum_ENSP00000264382-PF01055_XP_627049.1-PF01055_full_length	B	A	1827	1235	resi 324-797	AF2.2	0.24	430	all CA
+full_length/01_human-cparvum_ENSP00000264382-PF01055_XP_627049.1-PF01055_full_length	B	A	1827	1235	resi 324-797	AF3	0.29	464	all CA
+full_length/02_human-cparvum_ENSP00000340466-PF13802_XP_627049.1-PF01055_full_length	A	B	966	1235	resi 10-435	AF2.3 on domain-domain AF2.3	0.50	295	all CA
+full_length/02_human-cparvum_ENSP00000340466-PF13802_XP_627049.1-PF01055_full_length	A	B	966	1235	resi 10-435	AF2.1	0.51	282	all CA
+full_length/02_human-cparvum_ENSP00000340466-PF13802_XP_627049.1-PF01055_full_length	A	B	966	1235	resi 10-435	AF2.2	0.32	291	all CA
+full_length/02_human-cparvum_ENSP00000340466-PF13802_XP_627049.1-PF01055_full_length	A	B	966	1235	resi 10-435	AF3	0.46	274	all CA
+full_length/03_human-glamblia_ENSP00000357981-PF00112_XP_001706373.1_full_length	A	B	331	303	resi 79-299	AF2.3 on domain-domain AF2.3	0.30	195	all CA
+full_length/03_human-glamblia_ENSP00000357981-PF00112_XP_001706373.1_full_length	A	B	331	303	resi 79-299	AF2.1	0.28	211	all CA
+full_length/03_human-glamblia_ENSP00000357981-PF00112_XP_001706373.1_full_length	A	B	331	303	resi 79-299	AF2.2	0.28	196	all CA
+full_length/03_human-glamblia_ENSP00000357981-PF00112_XP_001706373.1_full_length	A	B	331	303	resi 79-299	AF3	0.31	214	all CA
+full_length/04_human-glamblia_ENSP00000357981-PF028246_XP_001709033.1_full_length	A	B	331	308	resi 75-295	AF2.3 on domain-domain AF2.3	0.23	188	all CA
+full_length/04_human-glamblia_ENSP00000357981-PF028246_XP_001709033.1_full_length	A	B	331	308	resi 75-295	AF2.1	0.23	198	all CA
+full_length/04_human-glamblia_ENSP00000357981-PF028246_XP_001709033.1_full_length	A	B	331	308	resi 75-295	AF2.2	0.15	196	all CA
+full_length/04_human-glamblia_ENSP00000357981-PF028246_XP_001709033.1_full_length	A	B	331	308	resi 75-295	AF3	0.31	196	all CA
+full_length/05_human-glamblia_ENSP00000357981-PF08246_XP_001704582.1_full_length	A	B	331	298	resi 75-293	AF2.3 on domain-domain AF2.3	0.21	187	all CA
+full_length/05_human-glamblia_ENSP00000357981-PF08246_XP_001704582.1_full_length	A	B	331	298	resi 75-293	AF2.1	0.18	208	all CA
+full_length/05_human-glamblia_ENSP00000357981-PF08246_XP_001704582.1_full_length	A	B	331	298	resi 75-293	AF2.2	0.12	206	all CA
+full_length/05_human-glamblia_ENSP00000357981-PF08246_XP_001704582.1_full_length	A	B	331	298	resi 75-293	AF3	0.28	205	all CA
+full_length/06_human-glamblia_ENSP00000357981-PF08246_XP_001704877.1_full_length	A	B	331	300	resi 75-296	AF2.3 on domain-domain AF2.3	0.21	187	all CA
+full_length/06_human-glamblia_ENSP00000357981-PF08246_XP_001704877.1_full_length	A	B	331	300	resi 75-296	AF2.1	0.17	210	all CA
+full_length/06_human-glamblia_ENSP00000357981-PF08246_XP_001704877.1_full_length	A	B	331	300	resi 75-296	AF2.2	0.15	216	all CA
+full_length/06_human-glamblia_ENSP00000357981-PF08246_XP_001704877.1_full_length	A	B	331	300	resi 75-296	AF3	0.26	204	all CA
+full_length/07_human-glamblia_ENSP00000357981-PF08246_XP_001706373.1_full_length	A	B	331	303	resi 79-299	AF2.3 on domain-domain AF2.3	0.36	188	all CA
+full_length/07_human-glamblia_ENSP00000357981-PF08246_XP_001706373.1_full_length	A	B	331	303	resi 79-299	AF2.1	0.39	187	all CA
+full_length/07_human-glamblia_ENSP00000357981-PF08246_XP_001706373.1_full_length	A	B	331	303	resi 79-299	AF2.2	0.23	201	all CA
+full_length/07_human-glamblia_ENSP00000357981-PF08246_XP_001706373.1_full_length	A	B	331	303	resi 79-299	AF3	0.48	208	all CA
+full_length/08_human-glamblia_ENSP00000357981-PF08246_XP_001708083.1_full_length	A	B	331	305	resi 82-299	AF2.3 on domain-domain AF2.3	0.17	178	all CA
+full_length/08_human-glamblia_ENSP00000357981-PF08246_XP_001708083.1_full_length	A	B	331	305	resi 82-299	AF2.1	0.21	198	all CA
+full_length/08_human-glamblia_ENSP00000357981-PF08246_XP_001708083.1_full_length	A	B	331	305	resi 82-299	AF2.2	0.18	203	all CA
+full_length/08_human-glamblia_ENSP00000357981-PF08246_XP_001708083.1_full_length	A	B	331	305	resi 82-299	AF3	0.24	186	all CA
+full_length/09_human-lbraziliensis_ENSP00000227378_XP_001566161.1_full_length	B	A	646	658	resi 6-612	AF2.3 on domain-domain AF2.3	0.08	501	all CA
+full_length/09_human-lbraziliensis_ENSP00000227378_XP_001566161.1_full_length	B	A	646	658	resi 6-612	AF2.1	0.95	598	all CA
+full_length/09_human-lbraziliensis_ENSP00000227378_XP_001566161.1_full_length	B	A	646	658	resi 6-612	AF2.2	0.34	528	all CA
+full_length/09_human-lbraziliensis_ENSP00000227378_XP_001566161.1_full_length	B	A	646	658	resi 6-612	AF3	0.48	520	all CA
+full_length/10_human-lbraziliensis_ENSP00000357998_XP_001566161.1_full_length	A	B	760	658	resi 38-642	AF2.3 on domain-domain AF2.3	0.20	479	all CA
+full_length/10_human-lbraziliensis_ENSP00000357998_XP_001566161.1_full_length	A	B	760	658	resi 38-642	AF2.1	0.77	548	all CA
+full_length/10_human-lbraziliensis_ENSP00000357998_XP_001566161.1_full_length	A	B	760	658	resi 38-642	AF2.2	0.49	488	all CA
+full_length/10_human-lbraziliensis_ENSP00000357998_XP_001566161.1_full_length	A	B	760	658	resi 38-642	AF3	0.44	481	all CA
+full_length/11_human-ldonovani_ENSP00000366179_XP_003862230.1_full_length	A	B	554	658	resi 38-642	AF2.3 on domain-domain AF2.3	0.16	487	all CA
+full_length/11_human-ldonovani_ENSP00000366179_XP_003862230.1_full_length	A	B	554	658	resi 38-642	AF2.1	0.61	448	all CA
+full_length/11_human-ldonovani_ENSP00000366179_XP_003862230.1_full_length	A	B	554	658	resi 38-642	AF2.2	0.35	492	all CA
+full_length/11_human-ldonovani_ENSP00000366179_XP_003862230.1_full_length	A	B	554	658	resi 38-642	AF3	0.64	524	all CA
+full_length/12_human-ldonovani_ENSP00000384144_XP_003862230.1_full_length	A	B	999	658	resi 38-642	AF2.3 on domain-domain AF2.3	0.34	437	all CA
+full_length/12_human-ldonovani_ENSP00000384144_XP_003862230.1_full_length	A	B	999	658	resi 38-642	AF2.1	1.14	525	all CA
+full_length/12_human-ldonovani_ENSP00000384144_XP_003862230.1_full_length	A	B	999	658	resi 38-642	AF2.2	0.34	482	all CA
+full_length/12_human-ldonovani_ENSP00000384144_XP_003862230.1_full_length	A	B	999	658	resi 38-642	AF3	0.91	235	part that superposes within 3 A
+full_length/13_human-linfantum_ENSP00000221801_XP_001463268.1_full_length	B	A	321	333	resi 88-314	AF2.3 on domain-domain AF2.3	0.18	209	all CA
+full_length/13_human-linfantum_ENSP00000221801_XP_001463268.1_full_length	B	A	321	333	resi 88-314	AF2.1	0.18	201	all CA
+full_length/13_human-linfantum_ENSP00000221801_XP_001463268.1_full_length	B	A	321	333	resi 88-314	AF2.2	0.13	203	all CA
+full_length/13_human-linfantum_ENSP00000221801_XP_001463268.1_full_length	B	A	321	333	resi 88-314	AF3	0.20	212	all CA
+full_length/14_human-linfantum_ENSP00000227378_XP_001470161.1_full_length	B	A	646	658	resi 6-612	AF2.3 on domain-domain AF2.3	0.08	496	all CA
+full_length/14_human-linfantum_ENSP00000227378_XP_001470161.1_full_length	B	A	646	658	resi 6-612	AF2.1	1.01	599	all CA
+full_length/14_human-linfantum_ENSP00000227378_XP_001470161.1_full_length	B	A	646	658	resi 6-612	AF2.2	0.30	507	all CA
+full_length/14_human-linfantum_ENSP00000227378_XP_001470161.1_full_length	B	A	646	658	resi 6-612	AF3	0.48	566	all CA
+full_length/15_human-linfantum_ENSP00000249356_XP_001470161.1_full_length	A	B	223	658	resi 38-642	AF2.3 on domain-domain AF2.3	0.24	475	all CA
+full_length/15_human-linfantum_ENSP00000249356_XP_001470161.1_full_length	A	B	223	658	resi 38-642	AF2.1	0.57	456	all CA
+full_length/15_human-linfantum_ENSP00000249356_XP_001470161.1_full_length	A	B	223	658	resi 38-642	AF2.2	0.42	490	all CA
+full_length/15_human-linfantum_ENSP00000249356_XP_001470161.1_full_length	A	B	223	658	resi 38-642	AF3	0.46	477	all CA
+full_length/16_human-linfantum_ENSP00000309334_XP_001463268.1_full_length	B	A	204	333	resi 2-193	AF2.3 on domain-domain AF2.3	0.12	167	all CA
+full_length/16_human-linfantum_ENSP00000309334_XP_001463268.1_full_length	B	A	204	333	resi 2-193	AF2.1	0.20	177	all CA
+full_length/16_human-linfantum_ENSP00000309334_XP_001463268.1_full_length	B	A	204	333	resi 2-193	AF2.2	0.11	172	all CA
+full_length/16_human-linfantum_ENSP00000309334_XP_001463268.1_full_length	B	A	204	333	resi 2-193	AF3	0.18	163	all CA
+full_length/17_human-lmexicana_ENSP00000227378_XP_003876961.1_full_length	B	A	646	658	resi 6-612	AF2.3 on domain-domain AF2.3	0.07	484	all CA
+full_length/17_human-lmexicana_ENSP00000227378_XP_003876961.1_full_length	B	A	646	658	resi 6-612	AF2.1	0.95	600	all CA
+full_length/17_human-lmexicana_ENSP00000227378_XP_003876961.1_full_length	B	A	646	658	resi 6-612	AF2.2	0.29	518	all CA
+full_length/17_human-lmexicana_ENSP00000227378_XP_003876961.1_full_length	B	A	646	658	resi 6-612	AF3	0.45	520	all CA
+full_length/18_human-lmexicana_ENSP00000297185_XP_003876961.1_full_length	A	B	679	658	resi 38-642	AF2.3 on domain-domain AF2.3	0.32	502	all CA
+full_length/18_human-lmexicana_ENSP00000297185_XP_003876961.1_full_length	A	B	679	658	resi 38-642	AF2.1	0.64	535	all CA
+full_length/18_human-lmexicana_ENSP00000297185_XP_003876961.1_full_length	A	B	679	658	resi 38-642	AF2.2	0.28	479	all CA
+full_length/18_human-lmexicana_ENSP00000297185_XP_003876961.1_full_length	A	B	679	658	resi 38-642	AF3	0.30	482	all CA
+full_length/19_human-lmexicana_ENSP00000302961_XP_003876961.1_full_length	A	B	840	658	resi 38-642	AF2.3 on domain-domain AF2.3	0.31	496	all CA
+full_length/19_human-lmexicana_ENSP00000302961_XP_003876961.1_full_length	A	B	840	658	resi 38-642	AF2.1	1.42	565	all CA
+full_length/19_human-lmexicana_ENSP00000302961_XP_003876961.1_full_length	A	B	840	658	resi 38-642	AF2.2	0.35	492	all CA
+full_length/19_human-lmexicana_ENSP00000302961_XP_003876961.1_full_length	A	B	840	658	resi 38-642	AF3	0.91	229	part that superposes within 3 A
+full_length/20_human-lmexicana_ENSP00000325875-PF02518_XP_003872486.1-PF00183_full_length	A	B	724	771	resi 221-750	AF2.3 on domain-domain AF2.3	0.92	385	all CA
+full_length/20_human-lmexicana_ENSP00000325875-PF02518_XP_003872486.1-PF00183_full_length	A	B	724	771	resi 221-750	AF2.1	0.41	438	all CA
+full_length/20_human-lmexicana_ENSP00000325875-PF02518_XP_003872486.1-PF00183_full_length	A	B	724	771	resi 221-750	AF2.2	0.25	442	all CA
+full_length/20_human-lmexicana_ENSP00000325875-PF02518_XP_003872486.1-PF00183_full_length	A	B	724	771	resi 221-750	AF3	0.48	437	all CA
+full_length/21_human-lmexicana_ENSP00000335153-PF02518_XP_003872486.1-PF00183_full_length	A	B	854	771	resi 221-750	AF2.3 on domain-domain AF2.3	0.97	387	all CA
+full_length/21_human-lmexicana_ENSP00000335153-PF02518_XP_003872486.1-PF00183_full_length	A	B	854	771	resi 221-750	AF2.1	0.36	422	all CA
+full_length/21_human-lmexicana_ENSP00000335153-PF02518_XP_003872486.1-PF00183_full_length	A	B	854	771	resi 221-750	AF2.2	0.32	443	all CA
+full_length/21_human-lmexicana_ENSP00000335153-PF02518_XP_003872486.1-PF00183_full_length	A	B	854	771	resi 221-750	AF3	0.42	421	all CA
+full_length/22_human-lmexicana_ENSP00000357998_XP_003876961.1_full_length	A	B	760	658	resi 38-642	AF2.3 on domain-domain AF2.3	0.26	467	all CA
+full_length/22_human-lmexicana_ENSP00000357998_XP_003876961.1_full_length	A	B	760	658	resi 38-642	AF2.1	0.79	560	all CA
+full_length/22_human-lmexicana_ENSP00000357998_XP_003876961.1_full_length	A	B	760	658	resi 38-642	AF2.2	0.34	471	all CA
+full_length/22_human-lmexicana_ENSP00000357998_XP_003876961.1_full_length	A	B	760	658	resi 38-642	AF3	0.64	517	all CA
+full_length/23_human-lmexicana_ENSP00000364802_XP_003876961.1_full_length	B	A	641	658	resi 6-612	AF2.3 on domain-domain AF2.3	0.07	494	all CA
+full_length/23_human-lmexicana_ENSP00000364802_XP_003876961.1_full_length	B	A	641	658	resi 6-612	AF2.1	0.89	556	all CA
+full_length/23_human-lmexicana_ENSP00000364802_XP_003876961.1_full_length	B	A	641	658	resi 6-612	AF2.2	0.40	530	all CA
+full_length/23_human-lmexicana_ENSP00000364802_XP_003876961.1_full_length	B	A	641	658	resi 6-612	AF3	0.55	557	all CA
+full_length/24_human-lmexicana_ENSP00000365991_XP_003876961.1_full_length	A	B	453	658	resi 38-642	AF2.3 on domain-domain AF2.3	0.25	476	all CA
+full_length/24_human-lmexicana_ENSP00000365991_XP_003876961.1_full_length	A	B	453	658	resi 38-642	AF2.1	0.51	433	all CA
+full_length/24_human-lmexicana_ENSP00000365991_XP_003876961.1_full_length	A	B	453	658	resi 38-642	AF2.2	1.11	469	all CA
+full_length/24_human-lmexicana_ENSP00000365991_XP_003876961.1_full_length	A	B	453	658	resi 38-642	AF3	0.80	479	all CA
+full_length/25_human-lmexicana_ENSP00000384144_XP_003876961.1_full_length	A	B	999	658	resi 38-642	AF2.3 on domain-domain AF2.3	0.33	457	all CA
+full_length/25_human-lmexicana_ENSP00000384144_XP_003876961.1_full_length	A	B	999	658	resi 38-642	AF2.1	0.97	504	all CA
+full_length/25_human-lmexicana_ENSP00000384144_XP_003876961.1_full_length	A	B	999	658	resi 38-642	AF2.2	0.29	466	all CA
+full_length/25_human-lmexicana_ENSP00000384144_XP_003876961.1_full_length	A	B	999	658	resi 38-642	AF3	0.88	233	part that superposes within 3 A
+full_length/26_human-pfalciparum_ENSP00000227378_PFI0875w_full_length	B	A	646	652	resi 6-612	AF2.3 on domain-domain AF2.3	0.09	484	all CA
+full_length/26_human-pfalciparum_ENSP00000227378_PFI0875w_full_length	B	A	646	652	resi 6-612	AF2.1	0.92	554	all CA
+full_length/26_human-pfalciparum_ENSP00000227378_PFI0875w_full_length	B	A	646	652	resi 6-612	AF2.2	0.35	514	all CA
+full_length/26_human-pfalciparum_ENSP00000227378_PFI0875w_full_length	B	A	646	652	resi 6-612	AF3	0.56	459	all CA
+full_length/27_human-pfalciparum_ENSP00000249356_PFI0875w_full_length	A	B	223	652	resi 30-631	AF2.3 on domain-domain AF2.3	0.08	462	all CA
+full_length/27_human-pfalciparum_ENSP00000249356_PFI0875w_full_length	A	B	223	652	resi 30-631	AF2.1	0.52	452	all CA
+full_length/27_human-pfalciparum_ENSP00000249356_PFI0875w_full_length	A	B	223	652	resi 30-631	AF2.2	0.23	456	all CA
+full_length/27_human-pfalciparum_ENSP00000249356_PFI0875w_full_length	A	B	223	652	resi 30-631	AF3	0.35	460	all CA
+full_length/28_human-pfalciparum_ENSP00000265028_PFI0875w_full_length	A	B	358	652	resi 30-631	AF2.3 on domain-domain AF2.3	0.13	465	all CA
+full_length/28_human-pfalciparum_ENSP00000265028_PFI0875w_full_length	A	B	358	652	resi 30-631	AF2.1	0.78	544	all CA
+full_length/28_human-pfalciparum_ENSP00000265028_PFI0875w_full_length	A	B	358	652	resi 30-631	AF2.2	0.78	465	all CA
+full_length/28_human-pfalciparum_ENSP00000265028_PFI0875w_full_length	A	B	358	652	resi 30-631	AF3	0.47	483	all CA
+full_length/29_human-pfalciparum_ENSP00000277865-PF02812_PF14_0286_full_length	A	B	558	510	resi 263-508	AF2.3 on domain-domain AF2.3	0.26	210	all CA
+full_length/29_human-pfalciparum_ENSP00000277865-PF02812_PF14_0286_full_length	A	B	558	510	resi 263-508	AF2.1	0.18	211	all CA
+full_length/29_human-pfalciparum_ENSP00000277865-PF02812_PF14_0286_full_length	A	B	558	510	resi 263-508	AF2.2	0.12	210	all CA
+full_length/29_human-pfalciparum_ENSP00000277865-PF02812_PF14_0286_full_length	A	B	558	510	resi 263-508	AF3	0.14	216	all CA
+full_length/30_human-pfalciparum_ENSP00000297185_PFI0875w_full_length	A	B	679	652	resi 30-631	AF2.3 on domain-domain AF2.3	0.15	472	all CA
+full_length/30_human-pfalciparum_ENSP00000297185_PFI0875w_full_length	A	B	679	652	resi 30-631	AF2.1	0.65	472	all CA
+full_length/30_human-pfalciparum_ENSP00000297185_PFI0875w_full_length	A	B	679	652	resi 30-631	AF2.2	0.26	505	all CA
+full_length/30_human-pfalciparum_ENSP00000297185_PFI0875w_full_length	A	B	679	652	resi 30-631	AF3	0.37	471	all CA
+full_length/31_human-pfalciparum_ENSP00000310219_PFI0875w_full_length	B	A	643	652	resi 8-613	AF2.3 on domain-domain AF2.3	0.08	473	all CA
+full_length/31_human-pfalciparum_ENSP00000310219_PFI0875w_full_length	B	A	643	652	resi 8-613	AF2.1	0.94	574	all CA
+full_length/31_human-pfalciparum_ENSP00000310219_PFI0875w_full_length	B	A	643	652	resi 8-613	AF2.2	0.26	521	all CA
+full_length/31_human-pfalciparum_ENSP00000310219_PFI0875w_full_length	B	A	643	652	resi 8-613	AF3	0.73	538	all CA
+full_length/32_human-pfalciparum_ENSP00000318687_PFI0875w_full_length	B	A	858	652	resi 3-705	AF2.3 on domain-domain AF2.3	0.10	559	all CA
+full_length/32_human-pfalciparum_ENSP00000318687_PFI0875w_full_length	B	A	858	652	resi 3-705	AF2.1	0.42	563	all CA
+full_length/32_human-pfalciparum_ENSP00000318687_PFI0875w_full_length	B	A	858	652	resi 3-705	AF2.2	0.27	562	all CA
+full_length/32_human-pfalciparum_ENSP00000318687_PFI0875w_full_length	B	A	858	652	resi 3-705	AF3	0.58	584	all CA
+full_length/33_human-pfalciparum_ENSP00000327589-PF02812_PF14_0286_full_length	A	B	558	510	resi 263-508	AF2.3 on domain-domain AF2.3	0.27	210	all CA
+full_length/33_human-pfalciparum_ENSP00000327589-PF02812_PF14_0286_full_length	A	B	558	510	resi 263-508	AF2.1	0.19	220	all CA
+full_length/33_human-pfalciparum_ENSP00000327589-PF02812_PF14_0286_full_length	A	B	558	510	resi 263-508	AF2.2	0.11	214	all CA
+full_length/33_human-pfalciparum_ENSP00000327589-PF02812_PF14_0286_full_length	A	B	558	510	resi 263-508	AF3	0.17	216	all CA
+full_length/34_human-pfalciparum_ENSP00000357998_PFI0875w_full_length	A	B	760	652	resi 30-631	AF2.3 on domain-domain AF2.3	0.16	475	all CA
+full_length/34_human-pfalciparum_ENSP00000357998_PFI0875w_full_length	A	B	760	652	resi 30-631	AF2.1	0.65	470	all CA
+full_length/34_human-pfalciparum_ENSP00000357998_PFI0875w_full_length	A	B	760	652	resi 30-631	AF2.2	0.34	462	all CA
+full_length/34_human-pfalciparum_ENSP00000357998_PFI0875w_full_length	A	B	760	652	resi 30-631	AF3	0.45	506	all CA
+full_length/35_human-pfalciparum_ENSP00000364802_PFI0875w_full_length	B	A	641	652	resi 6-612	AF2.3 on domain-domain AF2.3	0.11	499	all CA
+full_length/35_human-pfalciparum_ENSP00000364802_PFI0875w_full_length	B	A	641	652	resi 6-612	AF2.1	1.10	564	all CA
+full_length/35_human-pfalciparum_ENSP00000364802_PFI0875w_full_length	B	A	641	652	resi 6-612	AF2.2	0.37	540	all CA
+full_length/35_human-pfalciparum_ENSP00000364802_PFI0875w_full_length	B	A	641	652	resi 6-612	AF3	0.50	511	all CA
+full_length/36_human-pfalciparum_ENSP00000365991_PFI0875w_full_length	A	B	453	652	resi 30-631	AF2.3 on domain-domain AF2.3	0.12	439	all CA
+full_length/36_human-pfalciparum_ENSP00000365991_PFI0875w_full_length	A	B	453	652	resi 30-631	AF2.1	0.47	421	all CA
+full_length/36_human-pfalciparum_ENSP00000365991_PFI0875w_full_length	A	B	453	652	resi 30-631	AF2.2	0.97	465	all CA
+full_length/36_human-pfalciparum_ENSP00000365991_PFI0875w_full_length	A	B	453	652	resi 30-631	AF3	0.35	468	all CA
+full_length/37_human-pfalciparum_ENSP00000366179_PFI0875w_full_length	A	B	554	652	resi 30-631	AF2.3 on domain-domain AF2.3	0.10	456	all CA
+full_length/37_human-pfalciparum_ENSP00000366179_PFI0875w_full_length	A	B	554	652	resi 30-631	AF2.1	0.84	526	all CA
+full_length/37_human-pfalciparum_ENSP00000366179_PFI0875w_full_length	A	B	554	652	resi 30-631	AF2.2	0.29	493	all CA
+full_length/37_human-pfalciparum_ENSP00000366179_PFI0875w_full_length	A	B	554	652	resi 30-631	AF3	0.45	470	all CA
+full_length/38_human-pknowlesi_ENSP00000227378_PKH_071520_full_length	B	A	646	652	resi 6-612	AF2.3 on domain-domain AF2.3	0.06	486	all CA
+full_length/38_human-pknowlesi_ENSP00000227378_PKH_071520_full_length	B	A	646	652	resi 6-612	AF2.1	0.95	544	all CA
+full_length/38_human-pknowlesi_ENSP00000227378_PKH_071520_full_length	B	A	646	652	resi 6-612	AF2.2	0.32	541	all CA
+full_length/38_human-pknowlesi_ENSP00000227378_PKH_071520_full_length	B	A	646	652	resi 6-612	AF3	0.41	507	all CA
+full_length/39_human-pknowlesi_ENSP00000249356_PKH_071520_full_length	A	B	223	652	resi 30-631	AF2.3 on domain-domain AF2.3	0.08	500	all CA
+full_length/39_human-pknowlesi_ENSP00000249356_PKH_071520_full_length	A	B	223	652	resi 30-631	AF2.1	0.54	451	all CA
+full_length/39_human-pknowlesi_ENSP00000249356_PKH_071520_full_length	A	B	223	652	resi 30-631	AF2.2	0.46	478	all CA
+full_length/39_human-pknowlesi_ENSP00000249356_PKH_071520_full_length	A	B	223	652	resi 30-631	AF3	0.58	495	all CA
+full_length/40_human-pknowlesi_ENSP00000354554_PKH_124300_full_length	B	A	380	394	resi 88-359	AF2.3 on domain-domain AF2.3	0.23	240	all CA
+full_length/40_human-pknowlesi_ENSP00000354554_PKH_124300_full_length	B	A	380	394	resi 88-359	AF2.1	0.23	255	all CA
+full_length/40_human-pknowlesi_ENSP00000354554_PKH_124300_full_length	B	A	380	394	resi 88-359	AF2.2	0.12	245	all CA
+full_length/40_human-pknowlesi_ENSP00000354554_PKH_124300_full_length	B	A	380	394	resi 88-359	AF3	0.25	250	all CA
+full_length/41_human-pvivax_ENSP00000227378_PVX_099315_full_length	B	A	646	652	resi 6-612	AF2.3 on domain-domain AF2.3	0.09	498	all CA
+full_length/41_human-pvivax_ENSP00000227378_PVX_099315_full_length	B	A	646	652	resi 6-612	AF2.1	0.93	575	all CA
+full_length/41_human-pvivax_ENSP00000227378_PVX_099315_full_length	B	A	646	652	resi 6-612	AF2.2	0.27	511	all CA
+full_length/41_human-pvivax_ENSP00000227378_PVX_099315_full_length	B	A	646	652	resi 6-612	AF3	0.48	554	all CA
+full_length/42_human-pvivax_ENSP00000249356_PVX_099315_full_length	A	B	223	652	resi 30-631	AF2.3 on domain-domain AF2.3	0.08	475	all CA
+full_length/42_human-pvivax_ENSP00000249356_PVX_099315_full_length	A	B	223	652	resi 30-631	AF2.1	0.82	469	all CA
+full_length/42_human-pvivax_ENSP00000249356_PVX_099315_full_length	A	B	223	652	resi 30-631	AF2.2	0.60	463	all CA
+full_length/42_human-pvivax_ENSP00000249356_PVX_099315_full_length	A	B	223	652	resi 30-631	AF3	0.55	516	all CA
+full_length/43_human-pvivax_ENSP00000262061_PVX_113995_full_length	A	B	177	1281	resi 25-714	AF2.3 on domain-domain AF2.3	1.93	506	all CA
+full_length/43_human-pvivax_ENSP00000262061_PVX_113995_full_length	A	B	177	1281	resi 25-714	AF2.1	1.68	511	all CA
+full_length/43_human-pvivax_ENSP00000262061_PVX_113995_full_length	A	B	177	1281	resi 25-714	AF2.2	1.85	504	all CA
+full_length/43_human-pvivax_ENSP00000262061_PVX_113995_full_length	A	B	177	1281	resi 25-714	AF3	1.74	494	all CA
+full_length/44_human-pvivax_ENSP00000332887_PVX_117325_full_length	A	B	63	394	resi 163-379	AF2.3 on domain-domain AF2.3	0.22	173	all CA
+full_length/44_human-pvivax_ENSP00000332887_PVX_117325_full_length	A	B	63	394	resi 163-379	AF2.1	0.28	192	all CA
+full_length/44_human-pvivax_ENSP00000332887_PVX_117325_full_length	A	B	63	394	resi 163-379	AF2.2	0.14	181	all CA
+full_length/44_human-pvivax_ENSP00000332887_PVX_117325_full_length	A	B	63	394	resi 163-379	AF3	0.22	180	all CA
+full_length/45_human-pvivax_ENSP00000354554_PVX_117325_full_length	B	A	380	394	resi 88-359	AF2.3 on domain-domain AF2.3	0.24	256	all CA
+full_length/45_human-pvivax_ENSP00000354554_PVX_117325_full_length	B	A	380	394	resi 88-359	AF2.1	0.23	249	all CA
+full_length/45_human-pvivax_ENSP00000354554_PVX_117325_full_length	B	A	380	394	resi 88-359	AF2.2	0.17	261	all CA
+full_length/45_human-pvivax_ENSP00000354554_PVX_117325_full_length	B	A	380	394	resi 88-359	AF3	0.28	258	all CA
+full_length/46_human-smansoni_ENSP00000244601_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.3 on domain-domain AF2.3	0.14	54	CA with pLDDT >= 70
+full_length/46_human-smansoni_ENSP00000244601_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.1	0.55	95	part that superposes within 3 A
+full_length/46_human-smansoni_ENSP00000244601_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.2	0.77	109	part that superposes within 3 A
+full_length/46_human-smansoni_ENSP00000244601_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF3	0.80	99	part that superposes within 3 A
+full_length/47_human-smansoni_ENSP00000348924_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.3 on domain-domain AF2.3	0.14	63	CA with pLDDT >= 70
+full_length/47_human-smansoni_ENSP00000348924_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.1	0.49	95	part that superposes within 3 A
+full_length/47_human-smansoni_ENSP00000348924_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.2	0.59	109	part that superposes within 3 A
+full_length/47_human-smansoni_ENSP00000348924_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF3	0.71	95	part that superposes within 3 A
+full_length/48_human-smansoni_ENSP00000353074_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.3 on domain-domain AF2.3	0.14	56	CA with pLDDT >= 70
+full_length/48_human-smansoni_ENSP00000353074_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.1	0.72	106	part that superposes within 3 A
+full_length/48_human-smansoni_ENSP00000353074_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.2	0.72	99	part that superposes within 3 A
+full_length/48_human-smansoni_ENSP00000353074_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF3	0.88	107	part that superposes within 3 A
+full_length/49_human-smansoni_ENSP00000365991_Smp_049550__mRNA_full_length	A	B	504	648	resi 27-631	AF2.3 on domain-domain AF2.3	0.16	476	all CA
+full_length/49_human-smansoni_ENSP00000365991_Smp_049550__mRNA_full_length	A	B	504	648	resi 27-631	AF2.1	0.50	452	all CA
+full_length/49_human-smansoni_ENSP00000365991_Smp_049550__mRNA_full_length	A	B	504	648	resi 27-631	AF2.2	0.20	501	all CA
+full_length/49_human-smansoni_ENSP00000365991_Smp_049550__mRNA_full_length	A	B	504	648	resi 27-631	AF3	1.33	253	part that superposes within 3 A
+full_length/50_human-smansoni_ENSP00000366962_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.3 on domain-domain AF2.3	0.12	58	CA with pLDDT >= 70
+full_length/50_human-smansoni_ENSP00000366962_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.1	0.66	101	part that superposes within 3 A
+full_length/50_human-smansoni_ENSP00000366962_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF2.2	0.41	98	part that superposes within 3 A
+full_length/50_human-smansoni_ENSP00000366962_Smp_035980__mRNA_full_length	A	B	126	264	resi 30-255	AF3	0.70	95	part that superposes within 3 A
+full_length/51_human-tbrucei_ENSP00000252725_EAN78692_full_length	B	A	372	469	resi 42-79	AF2.3 on domain-domain AF2.3	0.40	35	all CA
+full_length/51_human-tbrucei_ENSP00000252725_EAN78692_full_length	B	A	372	469	resi 42-79	AF2.1	0.14	37	all CA
+full_length/51_human-tbrucei_ENSP00000252725_EAN78692_full_length	B	A	372	469	resi 42-79	AF2.2	0.08	37	all CA
+full_length/51_human-tbrucei_ENSP00000252725_EAN78692_full_length	B	A	372	469	resi 42-79	AF3	0.18	37	all CA
+full_length/52_human-tcruzi_ENSP00000253788-PF01777_XP_815664.1-PF00467_full_length	B	A	136	151	resi 52-136	AF2.3 on domain-domain AF2.3	0.21	82	all CA
+full_length/52_human-tcruzi_ENSP00000253788-PF01777_XP_815664.1-PF00467_full_length	B	A	136	151	resi 52-136	AF2.1	0.18	74	all CA
+full_length/52_human-tcruzi_ENSP00000253788-PF01777_XP_815664.1-PF00467_full_length	B	A	136	151	resi 52-136	AF2.2	0.08	79	all CA
+full_length/52_human-tcruzi_ENSP00000253788-PF01777_XP_815664.1-PF00467_full_length	B	A	136	151	resi 52-136	AF3	0.23	81	all CA
+full_length/53_human-tcruzi_ENSP00000296581_XP_808372.1_full_length	B	A	80	115	resi 11-74	AF2.3 on domain-domain AF2.3	0.19	57	all CA
+full_length/53_human-tcruzi_ENSP00000296581_XP_808372.1_full_length	B	A	80	115	resi 11-74	AF2.1	0.15	58	all CA
+full_length/53_human-tcruzi_ENSP00000296581_XP_808372.1_full_length	B	A	80	115	resi 11-74	AF2.2	0.12	60	all CA
+full_length/53_human-tcruzi_ENSP00000296581_XP_808372.1_full_length	B	A	80	115	resi 11-74	AF3	0.23	52	all CA
+full_length/54_human-tcruzi_ENSP00000300413_XP_808372.1_full_length	B	A	119	115	resi 6-70	AF2.3 on domain-domain AF2.3	0.12	50	all CA
+full_length/54_human-tcruzi_ENSP00000300413_XP_808372.1_full_length	B	A	119	115	resi 6-70	AF2.1	0.15	54	all CA
+full_length/54_human-tcruzi_ENSP00000300413_XP_808372.1_full_length	B	A	119	115	resi 6-70	AF2.2	0.12	58	all CA
+full_length/54_human-tcruzi_ENSP00000300413_XP_808372.1_full_length	B	A	119	115	resi 6-70	AF3	0.15	54	all CA
+full_length/55_human-tcruzi_ENSP00000301838_XP_816718.1_full_length	A	B	208	1758	resi 1487-1741	AF2.3 on domain-domain AF2.3	0.46	193	all CA
+full_length/55_human-tcruzi_ENSP00000301838_XP_816718.1_full_length	A	B	208	1758	resi 1487-1741	AF2.1	0.38	206	all CA
+full_length/55_human-tcruzi_ENSP00000301838_XP_816718.1_full_length	A	B	208	1758	resi 1487-1741	AF2.2	0.23	196	all CA
+full_length/55_human-tcruzi_ENSP00000301838_XP_816718.1_full_length	A	B	208	1758	resi 1487-1741	AF3	0.59	204	all CA
+full_length/56_human-tcruzi_ENSP00000337459_XP_810491.1_full_length	A	B	1434	445	resi 151-351	AF2.3 on domain-domain AF2.3	0.32	195	all CA
+full_length/56_human-tcruzi_ENSP00000337459_XP_810491.1_full_length	A	B	1434	445	resi 151-351	AF2.1	0.27	200	all CA
+full_length/56_human-tcruzi_ENSP00000337459_XP_810491.1_full_length	A	B	1434	445	resi 151-351	AF2.2	0.26	195	all CA
+full_length/56_human-tcruzi_ENSP00000337459_XP_810491.1_full_length	A	B	1434	445	resi 151-351	AF3	0.23	195	all CA
+full_length/57_human-tcruzi_ENSP00000433919_XP_808372.1_full_length	B	A	237	115	resi 35-164	AF2.3 on domain-domain AF2.3	0.90	93	all CA
+full_length/57_human-tcruzi_ENSP00000433919_XP_808372.1_full_length	B	A	237	115	resi 35-164	AF2.1	0.48	85	all CA
+full_length/57_human-tcruzi_ENSP00000433919_XP_808372.1_full_length	B	A	237	115	resi 35-164	AF2.2	0.50	95	all CA
+full_length/57_human-tcruzi_ENSP00000433919_XP_808372.1_full_length	B	A	237	115	resi 35-164	AF3	0.57	92	all CA
+full_length/58_human-tgondii_ENSP00000227378_TGME49_111720_full_length	B	A	646	668	resi 6-612	AF2.3 on domain-domain AF2.3	0.07	519	all CA
+full_length/58_human-tgondii_ENSP00000227378_TGME49_111720_full_length	B	A	646	668	resi 6-612	AF2.1	0.86	596	all CA
+full_length/58_human-tgondii_ENSP00000227378_TGME49_111720_full_length	B	A	646	668	resi 6-612	AF2.2	0.37	573	all CA
+full_length/58_human-tgondii_ENSP00000227378_TGME49_111720_full_length	B	A	646	668	resi 6-612	AF3	0.60	572	all CA
+full_length/59_human-tgondii_ENSP00000249356_TGME49_111720_full_length	A	B	223	668	resi 41-642	AF2.3 on domain-domain AF2.3	0.11	508	all CA
+full_length/59_human-tgondii_ENSP00000249356_TGME49_111720_full_length	A	B	223	668	resi 41-642	AF2.1	0.74	502	all CA
+full_length/59_human-tgondii_ENSP00000249356_TGME49_111720_full_length	A	B	223	668	resi 41-642	AF2.2	0.27	479	all CA
+full_length/59_human-tgondii_ENSP00000249356_TGME49_111720_full_length	A	B	223	668	resi 41-642	AF3	0.56	533	all CA
+full_length/60_human-tgondii_ENSP00000307786_TGME49_046540_full_length	A	B	105	398	resi 167-384	AF2.3 on domain-domain AF2.3	0.19	171	all CA
+full_length/60_human-tgondii_ENSP00000307786_TGME49_046540_full_length	A	B	105	398	resi 167-384	AF2.1	0.20	167	all CA
+full_length/60_human-tgondii_ENSP00000307786_TGME49_046540_full_length	A	B	105	398	resi 167-384	AF2.2	0.11	165	all CA
+full_length/60_human-tgondii_ENSP00000307786_TGME49_046540_full_length	A	B	105	398	resi 167-384	AF3	0.25	187	all CA
+full_length/61_human-tgondii_ENSP00000309565_TGME49_046540_full_length	A	B	91	398	resi 167-384	AF2.3 on domain-domain AF2.3	0.24	183	all CA
+full_length/61_human-tgondii_ENSP00000309565_TGME49_046540_full_length	A	B	91	398	resi 167-384	AF2.1	0.17	171	all CA
+full_length/61_human-tgondii_ENSP00000309565_TGME49_046540_full_length	A	B	91	398	resi 167-384	AF2.2	0.12	177	all CA
+full_length/61_human-tgondii_ENSP00000309565_TGME49_046540_full_length	A	B	91	398	resi 167-384	AF3	0.27	175	all CA
+full_length/62_human-tgondii_ENSP00000309871_TGME49_001130_full_length	B	A	632	746	resi 287-507	AF2.3 on domain-domain AF2.3	0.42	164	all CA
+full_length/62_human-tgondii_ENSP00000309871_TGME49_001130_full_length	B	A	632	746	resi 287-507	AF2.1	0.42	170	all CA
+full_length/62_human-tgondii_ENSP00000309871_TGME49_001130_full_length	B	A	632	746	resi 287-507	AF2.2	0.43	169	all CA
+full_length/62_human-tgondii_ENSP00000309871_TGME49_001130_full_length	B	A	632	746	resi 287-507	AF3	0.66	186	all CA
+full_length/63_human-tgondii_ENSP00000354554_TGME49_046540_full_length	B	A	380	398	resi 88-359	AF2.3 on domain-domain AF2.3	0.28	265	all CA
+full_length/63_human-tgondii_ENSP00000354554_TGME49_046540_full_length	B	A	380	398	resi 88-359	AF2.1	0.23	255	all CA
+full_length/63_human-tgondii_ENSP00000354554_TGME49_046540_full_length	B	A	380	398	resi 88-359	AF2.2	0.14	255	all CA
+full_length/63_human-tgondii_ENSP00000354554_TGME49_046540_full_length	B	A	380	398	resi 88-359	AF3	0.22	259	all CA
+full_length/64_human-tgondii_ENSP00000358931_TGME49_008820_full_length	A	B	596	1424	resi 570-1398	AF2.3 on domain-domain AF2.3	0.43	615	all CA
+full_length/64_human-tgondii_ENSP00000358931_TGME49_008820_full_length	A	B	596	1424	resi 570-1398	AF2.1	0.28	563	all CA
+full_length/64_human-tgondii_ENSP00000358931_TGME49_008820_full_length	A	B	596	1424	resi 570-1398	AF2.2	0.16	557	all CA
+full_length/64_human-tgondii_ENSP00000358931_TGME49_008820_full_length	A	B	596	1424	resi 570-1398	AF3	0.36	590	all CA
+full_length/65_human-tgondii_ENSP00000369456_TGME49_002300_full_length	B	A	194	222	resi 10-188	AF2.3 on domain-domain AF2.3	0.18	135	all CA
+full_length/65_human-tgondii_ENSP00000369456_TGME49_002300_full_length	B	A	194	222	resi 10-188	AF2.1	0.24	146	all CA
+full_length/65_human-tgondii_ENSP00000369456_TGME49_002300_full_length	B	A	194	222	resi 10-188	AF2.2	0.25	148	all CA
+full_length/65_human-tgondii_ENSP00000369456_TGME49_002300_full_length	B	A	194	222	resi 10-188	AF3	0.27	152	all CA
+full_length/66_human-tspiralis_ENSP00000258091_EFV60556_full_length	B	A	543	560	resi 32-522	AF2.3 on domain-domain AF2.3	0.40	467	all CA
+full_length/66_human-tspiralis_ENSP00000258091_EFV60556_full_length	B	A	543	560	resi 32-522	AF2.1	0.34	470	all CA
+full_length/66_human-tspiralis_ENSP00000258091_EFV60556_full_length	B	A	543	560	resi 32-522	AF2.2	0.20	452	all CA
+full_length/66_human-tspiralis_ENSP00000258091_EFV60556_full_length	B	A	543	560	resi 32-522	AF3	0.63	451	all CA
+full_length/67_human-tspiralis_ENSP00000396937_EFV54008_full_length	B	A	376	508	resi 232-334	AF2.3 on domain-domain AF2.3	0.44	91	all CA
+full_length/67_human-tspiralis_ENSP00000396937_EFV54008_full_length	B	A	376	508	resi 232-334	AF2.1	0.27	102	all CA
+full_length/67_human-tspiralis_ENSP00000396937_EFV54008_full_length	B	A	376	508	resi 232-334	AF2.2	0.13	99	all CA
+full_length/67_human-tspiralis_ENSP00000396937_EFV54008_full_length	B	A	376	508	resi 232-334	AF3	0.29	101	all CA

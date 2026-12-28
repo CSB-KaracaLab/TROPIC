@@ -1,0 +1,7 @@
+# macOS Finder files
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# unpacked PyMOL sessions
+results/pymol_sessions/*/*.pse

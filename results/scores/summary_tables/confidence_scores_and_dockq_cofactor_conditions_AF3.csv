@@ -1,0 +1,21 @@
+Modeling Condition,Model construct,CS,ipTM,pTM,Full length DockQ,Domain based DockQ
+Full length and two of each ion,Full length,0.89,0.90,0.83,0.28,0.92
+One of each ion,Domain based,0.88,0.88,0.90,0.76,0.89
+Two of each ion,Domain based,0.88,0.87,0.90,0.75,0.93
+"Five of Mg, Zn, Na, Fe",Domain based,0.87,0.87,0.89,0.76,0.93
+Three of each ion,Domain based,0.87,0.86,0.89,0.74,0.93
+"Ten of Mg, Zn, Na, Fe",Domain based,0.84,0.83,0.88,0.72,0.94
+Five of each ion,Domain based,0.83,0.82,0.87,0.69,0.90
+"Five of Mg, Zn, Na",Domain based,0.83,0.82,0.86,0.73,0.91
+20 of Zn and Fe,Domain based,0.81,0.80,0.85,0.71,0.88
+25 of Zn and Fe,Domain based,0.79,0.78,0.84,0.75,0.94
+15 of Zn and Fe,Domain based,0.78,0.77,0.83,0.76,0.90
+Full length with 25 Fe and 25 Zn,Full length,0.78,0.79,0.73,0.29,0.94
+"20 of Mg, Zn, Fe",Domain based,0.78,0.76,0.84,0.77,0.95
+"Five of Mg, Zn, Fe",Domain based,0.77,0.76,0.81,0.77,0.95
+30 of Zn and Fe,Domain based,0.75,0.73,0.81,0.74,0.92
+Ten of each ion,Domain based,0.72,0.70,0.80,0.64,0.86
+"Full length with 40 Ola, 10 Plm",Full length,0.63,0.63,0.65,0.29,0.93
+"Full length with 40 Ola, 20 Plm",Full length,0.61,0.60,0.63,0.25,0.93
+"Full length with one of each ATP, FAD, NAD, NAP, NDP, GTP",Full length,0.57,0.56,0.60,0.32,0.94
+"Full length with 100 Ola, 25 Plm",Full length,0.52,0.51,0.55,0.25,0.93
