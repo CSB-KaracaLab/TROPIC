@@ -1,0 +1,110 @@
+{
+    "massivefold": {
+        "run_massivefold": "run_alphafold.py",
+        "data_dir": "/gpfs/projects/etur03/TROPIC/mf185/af3_datadir_pdb20261028",
+        "jobfile_headers_dir": "/gpfs/projects/etur03/massivefold_1.8.5/headers",
+        "jobfile_templates_dir": "/gpfs/apps/MN5/ACC/MINIFORGE/24.3.0-0/envs/massivefold-1.8.5/lib/python3.12/site-packages/massivefold/parallelization/templates",
+        "scripts_dir": "/gpfs/apps/MN5/ACC/MINIFORGE/24.3.0-0/envs/massivefold-1.8.5/lib/python3.12/site-packages/massivefold/parallelization",
+        "output_dir": "/gpfs/scratch/etur03/TROPIC/mf185/cofactors/human-tgondii/output",
+        "logs_dir": "/gpfs/scratch/etur03/TROPIC/mf185/cofactors/human-tgondii/log",
+        "input_dir": "/gpfs/projects/etur03/TROPIC/mf185/input/cofactors/human-tgondii",
+        "pkl_format": "light"
+    },
+    "custom_params": {
+        "mn5_tmp_dir": "/gpfs/scratch/etur03/TROPIC/mf185/tmp",
+        "mn5_cpu_qos": "gp_ehpc",
+        "mn5_gpu_qos": "acc_ehpc",
+        "mn5_alignment_time": "08:00:00",
+        "mn5_jobarray_time": "02:00:00",
+        "mn5_post_time": "02:00:00"
+    },
+    "AF3_run": {
+        "fasta_chains": [
+            "protein",
+            "protein"
+        ],
+        "ligand": [
+            {
+                "ccdCodes": [
+                    "MG"
+                ],
+                "smiles": ""
+            },
+            {
+                "ccdCodes": [
+                    "ZN"
+                ],
+                "smiles": ""
+            },
+            {
+                "ccdCodes": [
+                    "CL"
+                ],
+                "smiles": ""
+            },
+            {
+                "ccdCodes": [
+                    "CA"
+                ],
+                "smiles": ""
+            },
+            {
+                "ccdCodes": [
+                    "NA"
+                ],
+                "smiles": ""
+            },
+            {
+                "ccdCodes": [
+                    "MN"
+                ],
+                "smiles": ""
+            },
+            {
+                "ccdCodes": [
+                    "K"
+                ],
+                "smiles": ""
+            },
+            {
+                "ccdCodes": [
+                    "FE"
+                ],
+                "smiles": ""
+            },
+            {
+                "ccdCodes": [
+                    "CU"
+                ],
+                "smiles": ""
+            },
+            {
+                "ccdCodes": [
+                    "CO"
+                ],
+                "smiles": ""
+            }
+        ],
+        "modifications": [
+            [
+                {
+                    "type": "",
+                    "sequence": "",
+                    "positions": []
+                }
+            ]
+        ],
+        "max_template_date": "2026-10-28",
+        "xla_python_client_preallocate": "true",
+        "xla_client_mem_fraction": "0.95",
+        "tf_force_unified_memory": "false",
+        "num_diffusion_samples": "5",
+        "unpairedMsa": "true",
+        "pairedMsa": "true",
+        "templates": "true"
+    },
+    "plots": {
+        "MF_plots_top_n_predictions": "10",
+        "MF_plots_chosen_plots": "DM_plddt_PAE,CF_PAEs"
+    }
+}

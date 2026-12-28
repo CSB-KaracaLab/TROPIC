@@ -1,0 +1,538 @@
+[
+ {
+  "name": "ENSP00000354554_TGME49_046540_10_of_each_ion",
+  "condition": "10_of_each_ion",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "MG",
+    10
+   ],
+   [
+    "ZN",
+    10
+   ],
+   [
+    "CL",
+    10
+   ],
+   [
+    "CA",
+    10
+   ],
+   [
+    "NA",
+    10
+   ],
+   [
+    "MN",
+    10
+   ],
+   [
+    "K",
+    10
+   ],
+   [
+    "FE",
+    10
+   ],
+   [
+    "CU",
+    10
+   ],
+   [
+    "CO",
+    10
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_10_of_mg_zn_na_fe",
+  "condition": "10_of_mg_zn_na_fe",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "MG",
+    10
+   ],
+   [
+    "ZN",
+    10
+   ],
+   [
+    "NA",
+    10
+   ],
+   [
+    "FE",
+    10
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_15_of_zn_fe",
+  "condition": "15_of_zn_fe",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "ZN",
+    15
+   ],
+   [
+    "FE",
+    15
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_20_of_mg_zn_fe",
+  "condition": "20_of_mg_zn_fe",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "MG",
+    20
+   ],
+   [
+    "ZN",
+    20
+   ],
+   [
+    "FE",
+    20
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_20_of_zn_fe",
+  "condition": "20_of_zn_fe",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "ZN",
+    20
+   ],
+   [
+    "FE",
+    20
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_25_of_zn_fe",
+  "condition": "25_of_zn_fe",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "ZN",
+    25
+   ],
+   [
+    "FE",
+    25
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_30_of_zn_fe",
+  "condition": "30_of_zn_fe",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "ZN",
+    30
+   ],
+   [
+    "FE",
+    30
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_five_of_each_ion",
+  "condition": "five_of_each_ion",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "MG",
+    5
+   ],
+   [
+    "ZN",
+    5
+   ],
+   [
+    "CL",
+    5
+   ],
+   [
+    "CA",
+    5
+   ],
+   [
+    "NA",
+    5
+   ],
+   [
+    "MN",
+    5
+   ],
+   [
+    "K",
+    5
+   ],
+   [
+    "FE",
+    5
+   ],
+   [
+    "CU",
+    5
+   ],
+   [
+    "CO",
+    5
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_five_of_mg_zn_fe",
+  "condition": "five_of_mg_zn_fe",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "MG",
+    5
+   ],
+   [
+    "ZN",
+    5
+   ],
+   [
+    "FE",
+    5
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_five_of_mg_zn_na_fe",
+  "condition": "five_of_mg_zn_na_fe",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "MG",
+    5
+   ],
+   [
+    "ZN",
+    5
+   ],
+   [
+    "NA",
+    5
+   ],
+   [
+    "FE",
+    5
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_five_of_mg_zn_na",
+  "condition": "five_of_mg_zn_na",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "MG",
+    5
+   ],
+   [
+    "ZN",
+    5
+   ],
+   [
+    "NA",
+    5
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_full_length_two_of_each_ion",
+  "condition": "full_length_two_of_each_ion",
+  "construct": "full_length",
+  "cofactors": [
+   [
+    "MG",
+    2
+   ],
+   [
+    "ZN",
+    2
+   ],
+   [
+    "CL",
+    2
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "NA",
+    2
+   ],
+   [
+    "MN",
+    2
+   ],
+   [
+    "K",
+    2
+   ],
+   [
+    "FE",
+    2
+   ],
+   [
+    "CU",
+    2
+   ],
+   [
+    "CO",
+    2
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_full_length_w_100_ola_25_plm",
+  "condition": "full_length_w_100_ola_25_plm",
+  "construct": "full_length",
+  "cofactors": [
+   [
+    "OLA",
+    100
+   ],
+   [
+    "PLM",
+    25
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_full_length_w_25_fe_25_zn",
+  "condition": "full_length_w_25_fe_25_zn",
+  "construct": "full_length",
+  "cofactors": [
+   [
+    "ZN",
+    25
+   ],
+   [
+    "FE",
+    25
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_full_length_w_40_ola_10_plm",
+  "condition": "full_length_w_40_ola_10_plm",
+  "construct": "full_length",
+  "cofactors": [
+   [
+    "OLA",
+    40
+   ],
+   [
+    "PLM",
+    10
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_full_length_w_40_ola_20_plm",
+  "condition": "full_length_w_40_ola_20_plm",
+  "construct": "full_length",
+  "cofactors": [
+   [
+    "OLA",
+    40
+   ],
+   [
+    "PLM",
+    20
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_full_length_w_one_of_each_atp_fad_nad_nap_ndp_gtp",
+  "condition": "full_length_w_one_of_each_atp_fad_nad_nap_ndp_gtp",
+  "construct": "full_length",
+  "cofactors": [
+   [
+    "ATP",
+    1
+   ],
+   [
+    "FAD",
+    1
+   ],
+   [
+    "NAP",
+    1
+   ],
+   [
+    "GTP",
+    1
+   ],
+   [
+    "NDP",
+    1
+   ],
+   [
+    "NAD",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_one_of_each_ion",
+  "condition": "one_of_each_ion",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "MG",
+    1
+   ],
+   [
+    "ZN",
+    1
+   ],
+   [
+    "CL",
+    1
+   ],
+   [
+    "CA",
+    1
+   ],
+   [
+    "NA",
+    1
+   ],
+   [
+    "MN",
+    1
+   ],
+   [
+    "K",
+    1
+   ],
+   [
+    "FE",
+    1
+   ],
+   [
+    "CU",
+    1
+   ],
+   [
+    "CO",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_three_of_each_ion",
+  "condition": "three_of_each_ion",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "MG",
+    3
+   ],
+   [
+    "ZN",
+    3
+   ],
+   [
+    "CL",
+    3
+   ],
+   [
+    "CA",
+    3
+   ],
+   [
+    "NA",
+    3
+   ],
+   [
+    "MN",
+    3
+   ],
+   [
+    "K",
+    3
+   ],
+   [
+    "FE",
+    3
+   ],
+   [
+    "CU",
+    3
+   ],
+   [
+    "CO",
+    3
+   ]
+  ]
+ },
+ {
+  "name": "ENSP00000354554_TGME49_046540_two_of_each_ion",
+  "condition": "two_of_each_ion",
+  "construct": "domain_based",
+  "cofactors": [
+   [
+    "MG",
+    2
+   ],
+   [
+    "ZN",
+    2
+   ],
+   [
+    "CL",
+    2
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "NA",
+    2
+   ],
+   [
+    "MN",
+    2
+   ],
+   [
+    "K",
+    2
+   ],
+   [
+    "FE",
+    2
+   ],
+   [
+    "CU",
+    2
+   ],
+   [
+    "CO",
+    2
+   ]
+  ]
+ }
+]
